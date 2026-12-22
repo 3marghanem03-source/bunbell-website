@@ -11,7 +11,7 @@ export const site = {
   name: 'BUNBELL',
   tagline: 'Ring the Flavor',
   /** Public address of the site, without a trailing slash. Needed for social previews; empty until the domain is known. */
-  url: '',
+  url: 'https://3marghanem03-source.github.io/bunbell-website',
   title: 'BUNBELL | برغر خلف الجامعة الأردنية، عمّان',
   description:
     'برغر لحمة ودجاج، راب، وبوكسات مشاركة من BUNBELL، خلف الجامعة الأردنية في عمّان. شوف المنيو واطلب على واتساب.',
