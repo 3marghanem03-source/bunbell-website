@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300"><defs>
+<linearGradient id="cheese" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFDD66"/><stop offset="0.4" stop-color="#FFC42E"/><stop offset="1" stop-color="#F5A00F"/></linearGradient>
+</defs><g transform="translate(150 150) scale(1)"><path d="M-120,10L10,-70L124,-6L-6,82Z" fill="#D98306"/><path d="M-120,-4L10,-84L124,-20L-6,68Z" fill="url(#cheese)"/><path d="M-84,-6L10,-62" stroke="#FFF3BF" stroke-width="9" stroke-linecap="round"/></g></svg>
